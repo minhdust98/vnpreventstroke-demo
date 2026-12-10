@@ -1,0 +1,335 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow"><title>VNPreventStroke · Prompt pack Draft 3</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--ink:#1d1d1f;--mute:#6e6e73;--line:#e5e5ea;--blue:#2563eb;--bg:#f5f5f7}
+*{box-sizing:border-box} body{margin:0;font-family:"Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+header{position:sticky;top:0;z-index:5;background:rgba(245,245,247,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:14px 32px}
+header h1{margin:0;font-size:20px;letter-spacing:-.01em} header .sub{color:var(--mute);font-size:13px;margin-top:2px}
+nav{margin-top:8px;font-size:13px;line-height:1.9} nav a{color:var(--blue);text-decoration:none;margin-right:10px}
+main{max-width:1240px;margin:0 auto;padding:24px 32px 80px}
+.intro{background:#fff;border-radius:16px;padding:20px 24px;margin-bottom:20px;font-size:14px;line-height:1.55}
+.intro h2{font-size:16px;margin:0 0 8px} .intro ol{margin:6px 0 0;padding-left:20px}
+.shot{display:grid;grid-template-columns:440px 1fr;gap:24px;background:#fff;border-radius:16px;padding:20px;margin-bottom:16px}
+.pics img{width:100%;border-radius:10px;border:1px solid var(--line);display:block;margin-bottom:8px;cursor:grab}
+.noimg{height:248px;border-radius:10px;background:#2b2b2e;color:#ddd;display:flex;align-items:center;justify-content:center;text-align:center;font-size:14px;padding:20px}
+.files{font:12px Consolas,monospace;color:var(--mute);word-break:break-all}
+.top{display:flex;gap:12px;align-items:center;flex-wrap:wrap} .top b{font-size:20px} .top span{color:var(--mute);font-size:14px}
+.tag{background:#eef2ff;color:var(--blue)!important;border-radius:999px;padding:2px 10px;font-weight:600}
+.see{margin:10px 0 6px;font-size:15px} .vo,.txt{margin:6px 0;font-size:14px;line-height:1.5}
+.lbl{display:inline-block;min-width:64px;font-weight:600;color:var(--mute)} .src{color:var(--mute);font-size:12px}
+.how{margin:8px 0;font-size:13px;color:#0a5;}
+.pr{margin-top:10px;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.prhead{display:flex;justify-content:space-between;align-items:center;background:#fafafa;padding:6px 10px;font-size:13px;font-weight:600}
+pre{margin:0;padding:10px 12px;white-space:pre-wrap;font:12.5px/1.5 Consolas,monospace;color:#333}
+button{border:0;background:var(--blue);color:#fff;border-radius:8px;padding:5px 14px;font-weight:600;cursor:pointer}
+button.ok{background:#16a34a}
+@media (max-width:900px){.shot{grid-template-columns:1fr}}
+</style></head><body>
+<header><h1>VNPreventStroke · Prompt pack Draft 3 · 3:00</h1>
+<div class="sub"><a href="storyboard.jpg" target="_blank">Storyboard</a> · <a href="prompts.txt" target="_blank">prompts.txt</a> · Kết: VNPreventStroke · 2 ứng dụng - 1 vòng tròn chăm sóc khép kín · Lời dẫn lấy nguyên văn “Lời dẫn gợi ý” trong spec</div>
+<nav><a href="#S01">S01</a> <a href="#S02">S02</a> <a href="#S03">S03</a> <a href="#S04">S04</a> <a href="#S05">S05</a> <a href="#S06">S06</a> <a href="#S07">S07</a> <a href="#S08">S08</a> <a href="#S09">S09</a> <a href="#S10">S10</a> <a href="#S11">S11</a> <a href="#S12">S12</a> <a href="#S13">S13</a> <a href="#S14">S14</a> <a href="#S15">S15</a> <a href="#S16">S16</a> <a href="#S17">S17</a> <a href="#S18">S18</a> <a href="#S19">S19</a> <a href="#S20">S20</a> <a href="#S21">S21</a> <a href="#S22">S22</a> <a href="#S23">S23</a> <a href="#S24">S24</a> <a href="#S25">S25</a> <a href="#S26">S26</a></nav></header>
+<main>
+<div class="intro"><h2>Cách dùng</h2>
+<ol>
+<li>Mở Flow (labs.google/fx/tools/flow) ở một tab khác, tạo Project “VNPreventStroke Draft 3”.</li>
+<li>Tạo ảnh nhân vật trước (mục ngay dưới), giữ ảnh ưng nhất.</li>
+<li>Làm lần lượt từng shot: lấy ảnh (kéo file trong thư mục <b>keyframes</b>, hoặc bấm vào ảnh ở đây để mở, chuột phải → Lưu ảnh), bấm <b>Copy</b> rồi dán prompt vào Flow.</li>
+<li>Thử S01, S05 và S15 trước: nếu logo hoặc chữ bị méo, dựng chuỗi banner (B0–B5) và các shot web trong CapCut bằng ảnh tĩnh.</li>
+<li>Flow không tự ghép ảnh với prompt khi tải cả thư mục lên; mỗi shot phải chọn ảnh và dán prompt riêng.</li>
+</ol></div>
+<div class="intro"><h2>Nhân vật (tạo trong Flow: chọn Image / Nano Banana, 16:9)</h2><div class="pr"><div class="prhead"><span>Ông An: ảnh tham chiếu nhân vật (tạo trong Flow, chọn Image / Nano Banana, 16:9)</span><button onclick="cp(this)">Copy</button></div><pre>Photorealistic portrait of Mr. An: a 68-year-old Vietnamese man, slim, short grey hair, kind tired face, wearing a light-blue short-sleeved button shirt, reading glasses on his head. He sits at a wooden table in a small, tidy Hanoi apartment living room: wooden table, a potted green plant, sheer curtain, soft morning window light. Front view, waist-up, neutral calm expression, looking slightly off camera. Natural light, 50 mm lens, plain composition, no text, no logos. 16:9.</pre></div><div class="pr"><div class="prhead"><span>Ông An: góc nghiêng (tạo thêm để giữ nhân vật đồng nhất)</span><button onclick="cp(this)">Copy</button></div><pre>Same man as the reference image: Mr. An: a 68-year-old Vietnamese man, slim, short grey hair, kind tired face, wearing a light-blue short-sleeved button shirt, reading glasses on his head. Three-quarter side view at the same wooden table, same shirt, same light. Photorealistic, no text. 16:9.</pre></div><div class="pr"><div class="prhead"><span>BS. Nam: ảnh tham chiếu nhân vật</span><button onclick="cp(this)">Copy</button></div><pre>Photorealistic portrait of Dr. Nam: a Vietnamese male doctor in his early 40s, short black hair, clean-shaven, white coat over a light-blue shirt, no name tag, standing in a bright modern hospital consultation room, waist-up, friendly professional expression, soft daylight, no text, no logos, no hospital name. 16:9.</pre></div></div>
+
+<section class="shot" id="S01">
+  <div class="pics"><a href="keyframes/B0_nen.png" target="_blank"><img src="keyframes/B0_nen.png" alt="keyframes/B0_nen.png" draggable="true"></a><a href="keyframes/B1_logo.png" target="_blank"><img src="keyframes/B1_logo.png" alt="keyframes/B1_logo.png" draggable="true"></a><div class="files">Khung đầu: keyframes/B0_nen.png · Khung cuối: keyframes/B1_logo.png</div></div>
+  <div class="meta">
+    <div class="top"><b>S01</b><span>0:00–0:05 (5 giây)</span><span class="tag">Veo · khung đầu + khung cuối</span></div>
+    <p class="see">Nền xanh nhạt có lưới chấm như banner; logo VNPreventStroke hiện ra, rồi dòng &quot;HỆ SINH THÁI Y TẾ SỐ&quot;, &quot;Giải pháp chăm sóc đột quỵ thông minh&quot; và câu phụ.</p>
+    <p class="vo"><span class="lbl">Lời dẫn</span>VNPreventStroke: giải pháp chăm sóc đột quỵ thông minh, <span class="src">(Standee/banner VNPreventStroke (Canva, PDF 80×180 cm))</span></p>
+    <p class="txt"><span class="lbl">Chữ</span>Chữ có sẵn trong khung B1</p>
+    <p class="how">Flow: bấm tên model → Video → Frames → ảnh khung đầu vào “+ Add start frame”, ảnh khung cuối vào “+ Add end frame” → 16:9, 6 giây → dán prompt → Generate.</p>
+    <div class="pr"><div class="prhead"><span>Prompt</span><button onclick="cp(this)">Copy</button></div><pre>First frame and last frame provided. The VNPreventStroke logo gently fades and scales in at the centre, then the small heading above it, the headline and the subtitle fade in softly one after another. Soft light-blue background with a faint network of thin lines and dots that stays perfectly still. Keep the VNPreventStroke heart-and-hand logo, the partner logos, the device screens and every word exactly as in the provided frames; do not redraw, translate, misspell or add any text. No people, no hands. Calm premium brand-film motion, 24 fps. 16:9. Audio: a soft airy whoosh and one warm piano note, no voice.  (Nếu logo hoặc chữ bị méo: bỏ clip, dựng trong CapCut bằng 2 ảnh khung đầu/khung cuối, chuyển cảnh Dissolve 0,5 giây.)</pre></div>
+  </div>
+</section>
+<section class="shot" id="S02">
+  <div class="pics"><a href="keyframes/B1_logo.png" target="_blank"><img src="keyframes/B1_logo.png" alt="keyframes/B1_logo.png" draggable="true"></a><a href="keyframes/B2_logo_app.png" target="_blank"><img src="keyframes/B2_logo_app.png" alt="keyframes/B2_logo_app.png" draggable="true"></a><div class="files">Khung đầu: keyframes/B1_logo.png · Khung cuối: keyframes/B2_logo_app.png</div></div>
+  <div class="meta">
+    <div class="top"><b>S02</b><span>0:05–0:10 (5 giây)</span><span class="tag">Veo · khung đầu + khung cuối</span></div>
+    <p class="see">Chữ mờ đi, logo thu nhỏ lên giữa trên cùng; điện thoại (app người bệnh) trồi lên bên trái, hiện nhãn &quot;Mobile App&quot;.</p>
+    <p class="vo"><span class="lbl">Lời dẫn</span>để việc theo dõi không dừng lại sau khi người bệnh xuất viện. <span class="src">(Standee/banner VNPreventStroke (Canva, PDF 80×180 cm))</span></p>
+    <p class="txt"><span class="lbl">Chữ</span>Mobile App</p>
+    <p class="how">Flow: bấm tên model → Video → Frames → ảnh khung đầu vào “+ Add start frame”, ảnh khung cuối vào “+ Add end frame” → 16:9, 6 giây → dán prompt → Generate.</p>
+    <div class="pr"><div class="prhead"><span>Prompt</span><button onclick="cp(this)">Copy</button></div><pre>First frame and last frame provided. The headline and subtitle fade out while the logo glides up and shrinks to the top centre; a smartphone rises smoothly from below into the left side of the frame, its screen already showing the app, and the label under it fades in. Soft light-blue background with a faint network of thin lines and dots that stays perfectly still. Keep the VNPreventStroke heart-and-hand logo, the partner logos, the device screens and every word exactly as in the provided frames; do not redraw, translate, misspell or add any text. No people, no hands. Calm premium brand-film motion, 24 fps. 16:9. Audio: a soft rising whoosh, no voice.  (Nếu logo hoặc chữ bị méo: bỏ clip, dựng trong CapCut bằng 2 ảnh khung đầu/khung cuối, chuyển cảnh Dissolve 0,5 giây.)</pre></div>
+  </div>
+</section>
+<section class="shot" id="S03">
+  <div class="pics"><a href="keyframes/B2_logo_app.png" target="_blank"><img src="keyframes/B2_logo_app.png" alt="keyframes/B2_logo_app.png" draggable="true"></a><a href="keyframes/B3_logo_app_web.png" target="_blank"><img src="keyframes/B3_logo_app_web.png" alt="keyframes/B3_logo_app_web.png" draggable="true"></a><div class="files">Khung đầu: keyframes/B2_logo_app.png · Khung cuối: keyframes/B3_logo_app_web.png</div></div>
+  <div class="meta">
+    <div class="top"><b>S03</b><span>0:10–0:15 (5 giây)</span><span class="tag">Veo · khung đầu + khung cuối</span></div>
+    <p class="see">Laptop (web bác sĩ) trượt vào bên phải, hiện nhãn &quot;Web App&quot;.</p>
+    <p class="vo"><span class="lbl">Lời dẫn</span>(không lời, chỉ nhạc) <span class="src">(—)</span></p>
+    <p class="txt"><span class="lbl">Chữ</span>Web App</p>
+    <p class="how">Flow: bấm tên model → Video → Frames → ảnh khung đầu vào “+ Add start frame”, ảnh khung cuối vào “+ Add end frame” → 16:9, 6 giây → dán prompt → Generate.</p>
+    <div class="pr"><div class="prhead"><span>Prompt</span><button onclick="cp(this)">Copy</button></div><pre>First frame and last frame provided. An open laptop slides in smoothly from the right and settles next to the phone; the label under it fades in. The logo and the phone stay still. Soft light-blue background with a faint network of thin lines and dots that stays perfectly still. Keep the VNPreventStroke heart-and-hand logo, the partner logos, the device screens and every word exactly as in the provided frames; do not redraw, translate, misspell or add any text. No people, no hands. Calm premium brand-film motion, 24 fps. 16:9. Audio: a soft whoosh, no voice.  (Nếu logo hoặc chữ bị méo: bỏ clip, dựng trong CapCut bằng 2 ảnh khung đầu/khung cuối, chuyển cảnh Dissolve 0,5 giây.)</pre></div>
+  </div>
+</section>
+<section class="shot" id="S04">
+  <div class="pics"><a href="keyframes/B3_logo_app_web.png" target="_blank"><img src="keyframes/B3_logo_app_web.png" alt="keyframes/B3_logo_app_web.png" draggable="true"></a><a href="keyframes/B4_cau-chu-de.png" target="_blank"><img src="keyframes/B4_cau-chu-de.png" alt="keyframes/B4_cau-chu-de.png" draggable="true"></a><div class="files">Khung đầu: keyframes/B3_logo_app_web.png · Khung cuối: keyframes/B4_cau-chu-de.png</div></div>
+  <div class="meta">
+    <div class="top"><b>S04</b><span>0:15–0:21 (6 giây)</span><span class="tag">Veo · khung đầu + khung cuối</span></div>
+    <p class="see">Vòng tròn xanh tự vẽ quanh hai thiết bị, hiện câu &quot;2 ứng dụng - 1 vòng tròn chăm sóc khép kín&quot;.</p>
+    <p class="vo"><span class="lbl">Lời dẫn</span>Hai ứng dụng, một vòng tròn chăm sóc khép kín. <span class="src">(Câu chủ đề nhóm chốt 10/12/2026 (banner: Hai ứng dụng - Một vòng tròn chăm sóc))</span></p>
+    <p class="txt"><span class="lbl">Chữ</span>2 ứng dụng - 1 vòng tròn chăm sóc khép kín</p>
+    <p class="how">Flow: bấm tên model → Video → Frames → ảnh khung đầu vào “+ Add start frame”, ảnh khung cuối vào “+ Add end frame” → 16:9, 6 giây → dán prompt → Generate.</p>
+    <div class="pr"><div class="prhead"><span>Prompt</span><button onclick="cp(this)">Copy</button></div><pre>First frame and last frame provided. A thin blue ring draws itself clockwise around the phone and the laptop, then the line of text at the bottom fades in. Everything else stays still. Soft light-blue background with a faint network of thin lines and dots that stays perfectly still. Keep the VNPreventStroke heart-and-hand logo, the partner logos, the device screens and every word exactly as in the provided frames; do not redraw, translate, misspell or add any text. No people, no hands. Calm premium brand-film motion, 24 fps. 16:9. Audio: one warm synth swell, no voice.  (Nếu logo hoặc chữ bị méo: bỏ clip, dựng trong CapCut bằng 2 ảnh khung đầu/khung cuối, chuyển cảnh Dissolve 0,5 giây.)</pre></div>
+  </div>
+</section>
+<section class="shot" id="S05">
+  <div class="pics"><a href="keyframes/S05_app_192-118.png" target="_blank"><img src="keyframes/S05_app_192-118.png" alt="keyframes/S05_app_192-118.png" draggable="true"></a><div class="files">keyframes/S05_app_192-118.png</div></div>
+  <div class="meta">
+    <div class="top"><b>S05</b><span>0:21–0:29 (8 giây)</span><span class="tag">Veo · từ ảnh (Frames)</span></div>
+    <p class="see">Điện thoại hiện 192/118 &quot;Huyết áp đang rất cao&quot;, máy quay đẩy chậm vào.</p>
+    <p class="vo"><span class="lbl">Lời dẫn</span>Nếu số đo nguy hiểm, app báo rõ, bình tĩnh, và có nút gọi 115 ngay trên màn. <span class="src">(App, Cảnh 6)</span></p>
+    <p class="txt"><span class="lbl">Chữ</span>L1: Ở nhà · App người bệnh</p>
+    <p class="how">Flow: bấm tên model → Video → Frames → kéo ảnh vào “+ Add start frame” → 16:9, 8 giây → dán prompt → Generate.</p>
+    <div class="pr"><div class="prhead"><span>Prompt</span><button onclick="cp(this)">Copy</button></div><pre>Start frame: a smartphone floating upright, showing a blood-pressure warning screen. Very slow, smooth push-in toward the phone (about 15% closer), the phone stays perfectly still. The phone/laptop screen is a fixed image: keep every on-screen element, word and number exactly as in the start frame. Do not redraw, animate, scroll, translate or add any text, icons or UI. No hands, no people. Seamless light-grey studio background, soft diffused key light, gentle realistic shadow, premium minimal product-film look, 24 fps. Audio: no dialogue, no music, only a very soft room tone. 16:9.</pre></div>
+  </div>
+</section>
+<section class="shot" id="S06">
+  <div class="pics"><a href="keyframes/S06_app_192-118_can-canh-goi-115.png" target="_blank"><img src="keyframes/S06_app_192-118_can-canh-goi-115.png" alt="keyframes/S06_app_192-118_can-canh-goi-115.png" draggable="true"></a><div class="files">keyframes/S06_app_192-118_can-canh-goi-115.png</div></div>
+  <div class="meta">
+    <div class="top"><b>S06</b><span>0:29–0:33 (4 giây)</span><span class="tag">Ảnh tĩnh + zoom (không cần Veo)</span></div>
+    <p class="see">Cận cảnh dòng &quot;Gọi 115 ngay nếu có…&quot; và nút Gọi 115. Không bấm.</p>
+    <p class="vo"><span class="lbl">Lời dẫn</span>(lặng một nhịp, chỉ nhạc) <span class="src">(—)</span></p>
+    <p class="txt"><span class="lbl">Chữ</span>Cấp cứu: 115</p>
+    <p class="how">CapCut: đặt ảnh vào timeline, zoom chậm 100% → 108%.</p>
+    <div class="pr"><div class="prhead"><span>Prompt</span><button onclick="cp(this)">Copy</button></div><pre>Không cần Veo: ảnh tĩnh + zoom chậm 100% → 108% trong CapCut (chữ dày, Veo dễ làm méo).</pre></div>
+  </div>
+</section>
+<section class="shot" id="S07">
+  <div class="pics"><a href="keyframes/S07_app_cau-hoi-dau-tien.png" target="_blank"><img src="keyframes/S07_app_cau-hoi-dau-tien.png" alt="keyframes/S07_app_cau-hoi-dau-tien.png" draggable="true"></a><div class="files">keyframes/S07_app_cau-hoi-dau-tien.png</div></div>
+  <div class="meta">
+    <div class="top"><b>S07</b><span>0:33–0:39 (6 giây)</span><span class="tag">Veo · từ ảnh (Frames)</span></div>
+    <p class="see">Màn &quot;Bạn đã từng bị đột quỵ chưa?&quot;.</p>
+    <p class="vo"><span class="lbl">Lời dẫn</span>App chỉ hỏi một câu để chia hướng: bạn đã từng bị đột quỵ chưa? <span class="src">(App, Cảnh 2)</span></p>
+    <p class="txt"><span class="lbl">Chữ</span>—</p>
+    <p class="how">Flow: bấm tên model → Video → Frames → kéo ảnh vào “+ Add start frame” → 16:9, 8 giây → dán prompt → Generate.</p>
+    <div class="pr"><div class="prhead"><span>Prompt</span><button onclick="cp(this)">Copy</button></div><pre>Start frame: a smartphone floating upright showing an onboarding question. Slow push-in while a soft band of light sweeps once across the glass from left to right. The phone/laptop screen is a fixed image: keep every on-screen element, word and number exactly as in the start frame. Do not redraw, animate, scroll, translate or add any text, icons or UI. No hands, no people. Seamless light-grey studio background, soft diffused key light, gentle realistic shadow, premium minimal product-film look, 24 fps. Audio: no dialogue, no music, only a very soft room tone. 16:9.</pre></div>
+  </div>
+</section>
+<section class="shot" id="S08">
+  <div class="pics"><a href="keyframes/S08_app_hom-nay_nhac-thuoc.png" target="_blank"><img src="keyframes/S08_app_hom-nay_nhac-thuoc.png" alt="keyframes/S08_app_hom-nay_nhac-thuoc.png" draggable="true"></a><div class="files">keyframes/S08_app_hom-nay_nhac-thuoc.png</div></div>
+  <div class="meta">
+    <div class="top"><b>S08</b><span>0:39–0:49 (10 giây: clip 8 giây, chạy chậm 80%)</span><span class="tag">Veo · từ ảnh (Frames)</span></div>
+    <p class="see">Trang chủ Hôm nay (trái) và thông báo nhắc thuốc trên màn khóa (phải).</p>
+    <p class="vo"><span class="lbl">Lời dẫn</span>Mở app là thấy ngay việc của hôm nay: thuốc buổi sáng, ghi huyết áp. Một chạm &quot;Đã dùng&quot; là xong cả buổi. <span class="src">(App, Cảnh 4)</span></p>
+    <p class="txt"><span class="lbl">Chữ</span>1 chạm · thuốc buổi sáng</p>
+    <p class="how">Flow: bấm tên model → Video → Frames → kéo ảnh vào “+ Add start frame” → 16:9, 8 giây → dán prompt → Generate.</p>
+    <div class="pr"><div class="prhead"><span>Prompt</span><button onclick="cp(this)">Copy</button></div><pre>Start frame: two smartphones side by side. Slow lateral dolly from the left phone to the right phone, ending centred on the right phone. The phone/laptop screen is a fixed image: keep every on-screen element, word and number exactly as in the start frame. Do not redraw, animate, scroll, translate or add any text, icons or UI. No hands, no people. Seamless light-grey studio background, soft diffused key light, gentle realistic shadow, premium minimal product-film look, 24 fps. Audio: no dialogue, no music, only a very soft room tone. 16:9.</pre></div>
+  </div>
+</section>
+<section class="shot" id="S09">
+  <div class="pics"><a href="keyframes/S09b_app_doc-don-thuoc.png" target="_blank"><img src="keyframes/S09b_app_doc-don-thuoc.png" alt="keyframes/S09b_app_doc-don-thuoc.png" draggable="true"></a><div class="files">a: ảnh nhân vật ông An · b: keyframes/S09b_app_doc-don-thuoc.png</div></div>
+  <div class="meta">
+    <div class="top"><b>S09</b><span>0:49–0:56 (4 + 3 giây)</span><span class="tag">Veo cảnh người + ảnh tĩnh</span></div>
+    <p class="see">a) Tay ông An giơ điện thoại chụp tờ đơn thuốc trên bàn. b) Cắt sang màn &quot;Thuốc đọc được&quot;.</p>
+    <p class="vo"><span class="lbl">Lời dẫn</span>Thêm thuốc mới thì chụp đơn hoặc quét mã QR, app đọc ra danh sách để chọn. <span class="src">(App, Cảnh 5)</span></p>
+    <p class="txt"><span class="lbl">Chữ</span>Quên liều chỉ được ghi nhận · Đọc đơn thuốc: mô phỏng</p>
+    <p class="how">Flow: bấm tên model → Video → Ingredients → gõ @ chọn ảnh nhân vật → 16:9, 8 giây → dán prompt → Generate. · CapCut: đặt ảnh vào timeline, zoom chậm 100% → 108%.</p>
+    <div class="pr"><div class="prhead"><span>Prompt a)</span><button onclick="cp(this)">Copy</button></div><pre>Over-the-shoulder close-up: the hands of Mr. An: a 68-year-old Vietnamese man, slim, short grey hair, kind tired face, wearing a light-blue short-sleeved button shirt, reading glasses on his head hold a smartphone horizontally above a paper prescription lying on the wooden table in a small, tidy Hanoi apartment living room: wooden table, a potted green plant, sheer curtain, soft morning window light, framing it like taking a photo. The prescription&#x27;s handwriting is blurred and illegible; the phone screen faces away from camera. Slow push-in. Photorealistic, natural skin texture, calm documentary tone, shallow depth of field, 35 mm lens, 24 fps. No on-screen text, no subtitles, no logos, no signage, no brand names. Any phone or laptop screen faces away from camera or is out of focus. Audio: a soft camera-shutter click, quiet room tone. 16:9.</pre></div><div class="pr"><div class="prhead"><span>Prompt b)</span><button onclick="cp(this)">Copy</button></div><pre>Ảnh tĩnh S09b + zoom chậm trong CapCut.</pre></div>
+  </div>
+</section>
+<section class="shot" id="S10">
+  <div class="pics"><a href="keyframes/S10_app_ghi-huyet-ap.png" target="_blank"><img src="keyframes/S10_app_ghi-huyet-ap.png" alt="keyframes/S10_app_ghi-huyet-ap.png" draggable="true"></a><div class="files">keyframes/S10_app_ghi-huyet-ap.png</div></div>
+  <div class="meta">
+    <div class="top"><b>S10</b><span>0:56–1:06 (10 giây: clip 8 giây, chạy chậm 80%)</span><span class="tag">Veo · từ ảnh (Frames)</span></div>
+    <p class="see">Bàn phím số lớn (trái) → kết quả 126/78 &quot;Tốt, trong mục tiêu&quot; (phải).</p>
+    <p class="vo"><span class="lbl">Lời dẫn</span>Đo huyết áp xong, người bệnh gõ hai số trên bàn phím lớn. App cho biết ngay số đo tốt hay cần chú ý. <span class="src">(App, Cảnh 6)</span></p>
+    <p class="txt"><span class="lbl">Chữ</span>—</p>
+    <p class="how">Flow: bấm tên model → Video → Frames → kéo ảnh vào “+ Add start frame” → 16:9, 8 giây → dán prompt → Generate.</p>
+    <div class="pr"><div class="prhead"><span>Prompt</span><button onclick="cp(this)">Copy</button></div><pre>Start frame: two smartphones side by side. Slow lateral dolly from the left phone to the right phone, ending centred on the right phone. The phone/laptop screen is a fixed image: keep every on-screen element, word and number exactly as in the start frame. Do not redraw, animate, scroll, translate or add any text, icons or UI. No hands, no people. Seamless light-grey studio background, soft diffused key light, gentle realistic shadow, premium minimal product-film look, 24 fps. Audio: no dialogue, no music, only a very soft room tone. 16:9.</pre></div>
+  </div>
+</section>
+<section class="shot" id="S11">
+  <div class="pics"><a href="keyframes/S11_app_chu-lon_nen-toi.png" target="_blank"><img src="keyframes/S11_app_chu-lon_nen-toi.png" alt="keyframes/S11_app_chu-lon_nen-toi.png" draggable="true"></a><div class="files">keyframes/S11_app_chu-lon_nen-toi.png</div></div>
+  <div class="meta">
+    <div class="top"><b>S11</b><span>1:06–1:12 (6 giây)</span><span class="tag">Veo · từ ảnh (Frames)</span></div>
+    <p class="see">Chữ Rất lớn (trái) và nền tối (phải).</p>
+    <p class="vo"><span class="lbl">Lời dẫn</span>App làm cho người lớn tuổi: chữ to, nút lớn, nền tối cho buổi tối. <span class="src">(App, Cảnh 15)</span></p>
+    <p class="txt"><span class="lbl">Chữ</span>Chữ Rất lớn · Nền tối</p>
+    <p class="how">Flow: bấm tên model → Video → Frames → kéo ảnh vào “+ Add start frame” → 16:9, 8 giây → dán prompt → Generate.</p>
+    <div class="pr"><div class="prhead"><span>Prompt</span><button onclick="cp(this)">Copy</button></div><pre>Start frame: two smartphones side by side, one light and one dark. Slow push-in toward the gap between them, both phones stay still. The phone/laptop screen is a fixed image: keep every on-screen element, word and number exactly as in the start frame. Do not redraw, animate, scroll, translate or add any text, icons or UI. No hands, no people. Seamless light-grey studio background, soft diffused key light, gentle realistic shadow, premium minimal product-film look, 24 fps. Audio: no dialogue, no music, only a very soft room tone. 16:9.</pre></div>
+  </div>
+</section>
+<section class="shot" id="S12">
+  <div class="pics"><a href="keyframes/S12_app_tro-ly-ai_be-fast.png" target="_blank"><img src="keyframes/S12_app_tro-ly-ai_be-fast.png" alt="keyframes/S12_app_tro-ly-ai_be-fast.png" draggable="true"></a><div class="files">keyframes/S12_app_tro-ly-ai_be-fast.png</div></div>
+  <div class="meta">
+    <div class="top"><b>S12</b><span>1:12–1:19 (7 giây)</span><span class="tag">Veo · từ ảnh (Frames)</span></div>
+    <p class="see">Trợ lý AI chuyển câu &quot;Tôi quên liều thuốc&quot; cho bác sĩ (trái); BE FAST (phải).</p>
+    <p class="vo"><span class="lbl">Lời dẫn</span>Câu nào về liều thuốc hay dấu hiệu đột quỵ, trợ lý chuyển cho bác sĩ. <span class="src">(App, Cảnh 11)</span></p>
+    <p class="txt"><span class="lbl">Chữ</span>Trợ lý AI · BE FAST</p>
+    <p class="how">Flow: bấm tên model → Video → Frames → kéo ảnh vào “+ Add start frame” → 16:9, 8 giây → dán prompt → Generate.</p>
+    <div class="pr"><div class="prhead"><span>Prompt</span><button onclick="cp(this)">Copy</button></div><pre>Start frame: two smartphones side by side. Slow lateral dolly from left to right. The phone/laptop screen is a fixed image: keep every on-screen element, word and number exactly as in the start frame. Do not redraw, animate, scroll, translate or add any text, icons or UI. No hands, no people. Seamless light-grey studio background, soft diffused key light, gentle realistic shadow, premium minimal product-film look, 24 fps. Audio: no dialogue, no music, only a very soft room tone. 16:9.</pre></div>
+  </div>
+</section>
+<section class="shot" id="S13">
+  <div class="pics"><div class="noimg">Không có ảnh giao diện.<br>Dùng ảnh nhân vật tạo ở mục “Nhân vật”.</div><div class="files">Ảnh nhân vật BS. Nam (tạo ở Phụ lục C)</div></div>
+  <div class="meta">
+    <div class="top"><b>S13</b><span>1:19–1:24 (5 giây)</span><span class="tag">Veo · cảnh người (Ingredients)</span></div>
+    <p class="see">BS. Nam (vai bác sĩ trong web demo) ngồi vào bàn, mở laptop. Đè nhãn L2.</p>
+    <p class="vo"><span class="lbl">Lời dẫn</span>Mở web lên, bác sĩ biết ngay hôm nay có 6 người cần can thiệp, <span class="src">(Web, A2)</span></p>
+    <p class="txt"><span class="lbl">Chữ</span>L2: Ở bệnh viện · Web bác sĩ</p>
+    <p class="how">Flow: bấm tên model → Video → Ingredients → gõ @ chọn ảnh nhân vật → 16:9, 8 giây → dán prompt → Generate.</p>
+    <div class="pr"><div class="prhead"><span>Prompt</span><button onclick="cp(this)">Copy</button></div><pre>Dr. Nam: a Vietnamese male doctor in his early 40s, short black hair, clean-shaven, white coat over a light-blue shirt, no name tag, sits down at a tidy desk in a bright, modern hospital consultation room in the morning and opens a silver laptop; the screen glow lights his face. Camera behind the laptop at eye level, the screen is not visible. Slow push-in. Photorealistic, natural skin texture, calm documentary tone, shallow depth of field, 35 mm lens, 24 fps. No on-screen text, no subtitles, no logos, no signage, no brand names. Any phone or laptop screen faces away from camera or is out of focus. Audio: quiet hospital corridor ambience, distant footsteps, a soft laptop click. 16:9.</pre></div>
+  </div>
+</section>
+<section class="shot" id="S14">
+  <div class="pics"><a href="keyframes/S14_web_tong-quan-6-14-28.png" target="_blank"><img src="keyframes/S14_web_tong-quan-6-14-28.png" alt="keyframes/S14_web_tong-quan-6-14-28.png" draggable="true"></a><div class="files">keyframes/S14_web_tong-quan-6-14-28.png</div></div>
+  <div class="meta">
+    <div class="top"><b>S14</b><span>1:24–1:31 (7 giây)</span><span class="tag">Veo · từ ảnh (Frames)</span></div>
+    <p class="see">Tổng quan bác sĩ: ba ô 6 · 14 · 28 và hàng đợi Cần can thiệp.</p>
+    <p class="vo"><span class="lbl">Lời dẫn</span>vì sao, và nên làm gì trước. <span class="src">(Web, A2)</span></p>
+    <p class="txt"><span class="lbl">Chữ</span>Cần can thiệp 6 · Cần theo dõi 14 · Ổn định 28</p>
+    <p class="how">Flow: bấm tên model → Video → Frames → kéo ảnh vào “+ Add start frame” → 16:9, 8 giây → dán prompt → Generate.</p>
+    <div class="pr"><div class="prhead"><span>Prompt</span><button onclick="cp(this)">Copy</button></div><pre>Start frame: an open laptop on a seamless light-grey background showing a dashboard. Slow push-in toward the upper-left part of the screen. Laptop stays still. The phone/laptop screen is a fixed image: keep every on-screen element, word and number exactly as in the start frame. Do not redraw, animate, scroll, translate or add any text, icons or UI. No hands, no people. Seamless light-grey studio background, soft diffused key light, gentle realistic shadow, premium minimal product-film look, 24 fps. Audio: no dialogue, no music, only a very soft room tone. 16:9.</pre></div>
+  </div>
+</section>
+<section class="shot" id="S15">
+  <div class="pics"><a href="keyframes/S15_web_hang-doi-mo-rong.png" target="_blank"><img src="keyframes/S15_web_hang-doi-mo-rong.png" alt="keyframes/S15_web_hang-doi-mo-rong.png" draggable="true"></a><div class="files">keyframes/S15_web_hang-doi-mo-rong.png</div></div>
+  <div class="meta">
+    <div class="top"><b>S15</b><span>1:31–1:39 (8 giây)</span><span class="tag">Veo · từ ảnh (Frames)</span></div>
+    <p class="see">Một dòng hàng đợi mở rộng: lý do, biểu đồ 7 ngày, gợi ý và nút xử lý.</p>
+    <p class="vo"><span class="lbl">Lời dẫn</span>Không cần mở hồ sơ: bác sĩ đọc lý do, gọi bệnh nhân, <span class="src">(Web, A3)</span></p>
+    <p class="txt"><span class="lbl">Chữ</span>—</p>
+    <p class="how">Flow: bấm tên model → Video → Frames → kéo ảnh vào “+ Add start frame” → 16:9, 8 giây → dán prompt → Generate.</p>
+    <div class="pr"><div class="prhead"><span>Prompt</span><button onclick="cp(this)">Copy</button></div><pre>Start frame: an open laptop showing a patient queue with one expanded row. Slow push-in toward the expanded row in the upper half of the screen. The phone/laptop screen is a fixed image: keep every on-screen element, word and number exactly as in the start frame. Do not redraw, animate, scroll, translate or add any text, icons or UI. No hands, no people. Seamless light-grey studio background, soft diffused key light, gentle realistic shadow, premium minimal product-film look, 24 fps. Audio: no dialogue, no music, only a very soft room tone. 16:9.</pre></div>
+  </div>
+</section>
+<section class="shot" id="S16">
+  <div class="pics"><a href="keyframes/S16_web_da-xu-ly.png" target="_blank"><img src="keyframes/S16_web_da-xu-ly.png" alt="keyframes/S16_web_da-xu-ly.png" draggable="true"></a><div class="files">keyframes/S16_web_da-xu-ly.png</div></div>
+  <div class="meta">
+    <div class="top"><b>S16</b><span>1:39–1:45 (6 giây)</span><span class="tag">Veo · từ ảnh (Frames)</span></div>
+    <p class="see">Sau khi bấm Đã xử lý và hẹn xem lại sau 3 ngày.</p>
+    <p class="vo"><span class="lbl">Lời dẫn</span>ghi lại đã làm gì, tất cả trên một dòng. <span class="src">(Web, A3)</span></p>
+    <p class="txt"><span class="lbl">Chữ</span>Mức độ chỉ tính từ dữ liệu; bấm &quot;đã xử lý&quot; không làm đổi mức</p>
+    <p class="how">Flow: bấm tên model → Video → Frames → kéo ảnh vào “+ Add start frame” → 16:9, 8 giây → dán prompt → Generate.</p>
+    <div class="pr"><div class="prhead"><span>Prompt</span><button onclick="cp(this)">Copy</button></div><pre>Start frame: an open laptop showing a patient queue. Gentle slow pan from left to right across the screen. The phone/laptop screen is a fixed image: keep every on-screen element, word and number exactly as in the start frame. Do not redraw, animate, scroll, translate or add any text, icons or UI. No hands, no people. Seamless light-grey studio background, soft diffused key light, gentle realistic shadow, premium minimal product-film look, 24 fps. Audio: no dialogue, no music, only a very soft room tone. 16:9.</pre></div>
+  </div>
+</section>
+<section class="shot" id="S17">
+  <div class="pics"><a href="keyframes/S17_web_ho-so-mot-trang.png" target="_blank"><img src="keyframes/S17_web_ho-so-mot-trang.png" alt="keyframes/S17_web_ho-so-mot-trang.png" draggable="true"></a><div class="files">keyframes/S17_web_ho-so-mot-trang.png</div></div>
+  <div class="meta">
+    <div class="top"><b>S17</b><span>1:45–1:53 (8 giây)</span><span class="tag">Veo · từ ảnh (Frames)</span></div>
+    <p class="see">Hồ sơ một trang của bệnh nhân Cần can thiệp.</p>
+    <p class="vo"><span class="lbl">Lời dẫn</span>Mọi thứ về một bệnh nhân trên một trang: con số, xu hướng, thuốc, nguy cơ và việc cần làm. <span class="src">(Web, A6)</span></p>
+    <p class="txt"><span class="lbl">Chữ</span>—</p>
+    <p class="how">Flow: bấm tên model → Video → Frames → kéo ảnh vào “+ Add start frame” → 16:9, 8 giây → dán prompt → Generate.</p>
+    <div class="pr"><div class="prhead"><span>Prompt</span><button onclick="cp(this)">Copy</button></div><pre>Start frame: an open laptop showing a one-page patient profile. Slow pull-back from slightly close to the full laptop. The phone/laptop screen is a fixed image: keep every on-screen element, word and number exactly as in the start frame. Do not redraw, animate, scroll, translate or add any text, icons or UI. No hands, no people. Seamless light-grey studio background, soft diffused key light, gentle realistic shadow, premium minimal product-film look, 24 fps. Audio: no dialogue, no music, only a very soft room tone. 16:9.</pre></div>
+  </div>
+</section>
+<section class="shot" id="S18">
+  <div class="pics"><a href="keyframes/S18_web_ho-so-ban-dau.png" target="_blank"><img src="keyframes/S18_web_ho-so-ban-dau.png" alt="keyframes/S18_web_ho-so-ban-dau.png" draggable="true"></a><div class="files">keyframes/S18_web_ho-so-ban-dau.png</div></div>
+  <div class="meta">
+    <div class="top"><b>S18</b><span>1:53–2:00 (7 giây)</span><span class="tag">Veo · từ ảnh (Frames)</span></div>
+    <p class="see">Tab Hồ sơ ban đầu: những gì bệnh nhân khai trên app, nút Xác nhận.</p>
+    <p class="vo"><span class="lbl">Lời dẫn</span>Những gì bệnh nhân khai trên app hiện ngay trong hồ sơ, bác sĩ chỉ cần xác nhận. <span class="src">(Web, A8)</span></p>
+    <p class="txt"><span class="lbl">Chữ</span>BN khai → BS xác nhận</p>
+    <p class="how">Flow: bấm tên model → Video → Frames → kéo ảnh vào “+ Add start frame” → 16:9, 8 giây → dán prompt → Generate.</p>
+    <div class="pr"><div class="prhead"><span>Prompt</span><button onclick="cp(this)">Copy</button></div><pre>Start frame: an open laptop showing a patient record panel with a table. Slow push-in toward the centre of the screen. The phone/laptop screen is a fixed image: keep every on-screen element, word and number exactly as in the start frame. Do not redraw, animate, scroll, translate or add any text, icons or UI. No hands, no people. Seamless light-grey studio background, soft diffused key light, gentle realistic shadow, premium minimal product-film look, 24 fps. Audio: no dialogue, no music, only a very soft room tone. 16:9.</pre></div>
+  </div>
+</section>
+<section class="shot" id="S19">
+  <div class="pics"><a href="keyframes/S19_web_tong-quan-khoa.png" target="_blank"><img src="keyframes/S19_web_tong-quan-khoa.png" alt="keyframes/S19_web_tong-quan-khoa.png" draggable="true"></a><div class="files">keyframes/S19_web_tong-quan-khoa.png</div></div>
+  <div class="meta">
+    <div class="top"><b>S19</b><span>2:00–2:08 (8 giây)</span><span class="tag">Veo · từ ảnh (Frames)</span></div>
+    <p class="see">Tổng quan khoa: 5 ô số và 10 biểu đồ; máy quay đẩy vào nửa trên. Đè nhãn L3.</p>
+    <p class="vo"><span class="lbl">Lời dẫn</span>Trưởng khoa nhìn một trang là nắm được cả khoa: bao nhiêu người cần can thiệp, <span class="src">(Web, B1)</span></p>
+    <p class="txt"><span class="lbl">Chữ</span>L3: Ở cấp khoa · Quản lý khoa</p>
+    <p class="how">Flow: bấm tên model → Video → Frames → kéo ảnh vào “+ Add start frame” → 16:9, 8 giây → dán prompt → Generate.</p>
+    <div class="pr"><div class="prhead"><span>Prompt</span><button onclick="cp(this)">Copy</button></div><pre>Start frame: an open laptop showing a department dashboard with charts. Slow push-in toward the top half of the screen. The phone/laptop screen is a fixed image: keep every on-screen element, word and number exactly as in the start frame. Do not redraw, animate, scroll, translate or add any text, icons or UI. No hands, no people. Seamless light-grey studio background, soft diffused key light, gentle realistic shadow, premium minimal product-film look, 24 fps. Audio: no dialogue, no music, only a very soft room tone. 16:9.</pre></div>
+  </div>
+</section>
+<section class="shot" id="S20">
+  <div class="pics"><a href="keyframes/S20_web_nguong-canh-bao.png" target="_blank"><img src="keyframes/S20_web_nguong-canh-bao.png" alt="keyframes/S20_web_nguong-canh-bao.png" draggable="true"></a><div class="files">keyframes/S20_web_nguong-canh-bao.png</div></div>
+  <div class="meta">
+    <div class="top"><b>S20</b><span>2:08–2:14 (6 giây)</span><span class="tag">Veo · từ ảnh (Frames)</span></div>
+    <p class="see">Ngưỡng cảnh báo đang sửa (bản nháp).</p>
+    <p class="vo"><span class="lbl">Lời dẫn</span>khoa đạt mục tiêu đến đâu, bác sĩ nào đang quá tải. <span class="src">(Web, B1)</span></p>
+    <p class="txt"><span class="lbl">Chữ</span>Trước khi Lưu, web báo có bao nhiêu bệnh nhân sẽ đổi mức độ</p>
+    <p class="how">Flow: bấm tên model → Video → Frames → kéo ảnh vào “+ Add start frame” → 16:9, 8 giây → dán prompt → Generate.</p>
+    <div class="pr"><div class="prhead"><span>Prompt</span><button onclick="cp(this)">Copy</button></div><pre>Start frame: an open laptop showing a settings form. Slow pan from left to right. The phone/laptop screen is a fixed image: keep every on-screen element, word and number exactly as in the start frame. Do not redraw, animate, scroll, translate or add any text, icons or UI. No hands, no people. Seamless light-grey studio background, soft diffused key light, gentle realistic shadow, premium minimal product-film look, 24 fps. Audio: no dialogue, no music, only a very soft room tone. 16:9.</pre></div>
+  </div>
+</section>
+<section class="shot" id="S21">
+  <div class="pics"><a href="keyframes/S21_web_ho-so-chi-doc.png" target="_blank"><img src="keyframes/S21_web_ho-so-chi-doc.png" alt="keyframes/S21_web_ho-so-chi-doc.png" draggable="true"></a><div class="files">keyframes/S21_web_ho-so-chi-doc.png</div></div>
+  <div class="meta">
+    <div class="top"><b>S21</b><span>2:14–2:22 (8 giây)</span><span class="tag">Veo · từ ảnh (Frames)</span></div>
+    <p class="see">Hồ sơ bệnh nhân ở chế độ chỉ đọc: không có nút Gọi, Nhắn, Xử lý.</p>
+    <p class="vo"><span class="lbl">Lời dẫn</span>Quản lý xem được hồ sơ để nắm tình hình, nhưng việc điều trị vẫn là của bác sĩ phụ trách. <span class="src">(Web, B5)</span></p>
+    <p class="txt"><span class="lbl">Chữ</span>Quản lý: chỉ đọc</p>
+    <p class="how">Flow: bấm tên model → Video → Frames → kéo ảnh vào “+ Add start frame” → 16:9, 8 giây → dán prompt → Generate.</p>
+    <div class="pr"><div class="prhead"><span>Prompt</span><button onclick="cp(this)">Copy</button></div><pre>Start frame: an open laptop showing a read-only patient profile. Slow push-in toward the top of the screen. The phone/laptop screen is a fixed image: keep every on-screen element, word and number exactly as in the start frame. Do not redraw, animate, scroll, translate or add any text, icons or UI. No hands, no people. Seamless light-grey studio background, soft diffused key light, gentle realistic shadow, premium minimal product-film look, 24 fps. Audio: no dialogue, no music, only a very soft room tone. 16:9.</pre></div>
+  </div>
+</section>
+<section class="shot" id="S22">
+  <div class="pics"><a href="keyframes/S22_app_thong-bao_tin-nhan-bac-si.png" target="_blank"><img src="keyframes/S22_app_thong-bao_tin-nhan-bac-si.png" alt="keyframes/S22_app_thong-bao_tin-nhan-bac-si.png" draggable="true"></a><div class="files">a: ảnh nhân vật ông An · b: keyframes/S22_app_thong-bao_tin-nhan-bac-si.png</div></div>
+  <div class="meta">
+    <div class="top"><b>S22</b><span>2:22–2:31 (4 + 5 giây)</span><span class="tag">Veo cảnh người + Veo từ ảnh</span></div>
+    <p class="see">a) Điện thoại trên bàn sáng lên, ông An cầm lên đọc. b) Tab Thông báo (trái) và tin nhắn của bác sĩ (phải). Đè nhãn L4.</p>
+    <p class="vo"><span class="lbl">Lời dẫn</span>Tab Thông báo gom mọi thứ cần làm: tin nhắn của bác sĩ, nhắc thuốc theo từng buổi và việc đo trong ngày. <span class="src">(App, Cảnh 13)</span></p>
+    <p class="txt"><span class="lbl">Chữ</span>L4: Vòng tròn chăm sóc · Bác sĩ → người bệnh</p>
+    <p class="how">Flow: bấm tên model → Video → Ingredients → gõ @ chọn ảnh nhân vật → 16:9, 8 giây → dán prompt → Generate. · Flow: bấm tên model → Video → Frames → kéo ảnh vào “+ Add start frame” → 16:9, 8 giây → dán prompt → Generate.</p>
+    <div class="pr"><div class="prhead"><span>Prompt a)</span><button onclick="cp(this)">Copy</button></div><pre>In a small, tidy Hanoi apartment living room: wooden table, a potted green plant, sheer curtain, soft morning window light, a smartphone lies face-up on the wooden table; its screen lights up with a soft vibration. The hand of Mr. An: a 68-year-old Vietnamese man, slim, short grey hair, kind tired face, wearing a light-blue short-sleeved button shirt, reading glasses on his head enters the frame and picks it up; he reads it and nods slightly. Camera from behind his shoulder, screen out of focus. Photorealistic, natural skin texture, calm documentary tone, shallow depth of field, 35 mm lens, 24 fps. No on-screen text, no subtitles, no logos, no signage, no brand names. Any phone or laptop screen faces away from camera or is out of focus. Audio: a gentle notification chime and phone buzz, birds outside. 16:9.</pre></div><div class="pr"><div class="prhead"><span>Prompt b)</span><button onclick="cp(this)">Copy</button></div><pre>Start frame: two smartphones side by side. Very slow push-in toward the right phone. The phone/laptop screen is a fixed image: keep every on-screen element, word and number exactly as in the start frame. Do not redraw, animate, scroll, translate or add any text, icons or UI. No hands, no people. Seamless light-grey studio background, soft diffused key light, gentle realistic shadow, premium minimal product-film look, 24 fps. Audio: no dialogue, no music, only a very soft room tone. 16:9.</pre></div>
+  </div>
+</section>
+<section class="shot" id="S23">
+  <div class="pics"><a href="keyframes/S23_app_dong-y-khong-chon-san.png" target="_blank"><img src="keyframes/S23_app_dong-y-khong-chon-san.png" alt="keyframes/S23_app_dong-y-khong-chon-san.png" draggable="true"></a><div class="files">keyframes/S23_app_dong-y-khong-chon-san.png</div></div>
+  <div class="meta">
+    <div class="top"><b>S23</b><span>2:31–2:37 (6 giây)</span><span class="tag">Veo · từ ảnh (Frames)</span></div>
+    <p class="see">Màn Đăng ký: câu đồng ý chia sẻ dữ liệu, chưa ô nào được chọn.</p>
+    <p class="vo"><span class="lbl">Lời dẫn</span>Hai câu về chia sẻ dữ liệu không được chọn sẵn: người bệnh tự quyết. <span class="src">(App, Cảnh 1)</span></p>
+    <p class="txt"><span class="lbl">Chữ</span>Người bệnh tự quyết</p>
+    <p class="how">Flow: bấm tên model → Video → Frames → kéo ảnh vào “+ Add start frame” → 16:9, 8 giây → dán prompt → Generate.</p>
+    <div class="pr"><div class="prhead"><span>Prompt</span><button onclick="cp(this)">Copy</button></div><pre>Start frame: extreme close-up of a phone screen with a consent question and two unselected buttons. Imperceptibly slow push-in, almost static. The phone/laptop screen is a fixed image: keep every on-screen element, word and number exactly as in the start frame. Do not redraw, animate, scroll, translate or add any text, icons or UI. No hands, no people. Seamless light-grey studio background, soft diffused key light, gentle realistic shadow, premium minimal product-film look, 24 fps. Audio: no dialogue, no music, only a very soft room tone. 16:9.</pre></div>
+  </div>
+</section>
+<section class="shot" id="S24">
+  <div class="pics"><a href="keyframes/S24_app_126-78-nen-toi.png" target="_blank"><img src="keyframes/S24_app_126-78-nen-toi.png" alt="keyframes/S24_app_126-78-nen-toi.png" draggable="true"></a><div class="files">a: ảnh nhân vật ông An · b: keyframes/S24_app_126-78-nen-toi.png</div></div>
+  <div class="meta">
+    <div class="top"><b>S24</b><span>2:37–2:42 (3 + 2 giây)</span><span class="tag">Veo cảnh người + ảnh tĩnh</span></div>
+    <p class="see">a) Một buổi tối: ông An tháo vòng bít, nhìn điện thoại, mỉm cười nhẹ. b) Màn 126/78 &quot;Tốt, trong mục tiêu&quot; ở nền tối.</p>
+    <p class="vo"><span class="lbl">Lời dẫn</span>(không lời, nhạc lên) <span class="src">(App, Cảnh 15 (Kết quả, nền tối))</span></p>
+    <p class="txt"><span class="lbl">Chữ</span>—</p>
+    <p class="how">Flow: bấm tên model → Video → Ingredients → gõ @ chọn ảnh nhân vật → 16:9, 8 giây → dán prompt → Generate. · CapCut: đặt ảnh vào timeline, zoom chậm 100% → 108%.</p>
+    <div class="pr"><div class="prhead"><span>Prompt a)</span><button onclick="cp(this)">Copy</button></div><pre>Evening in a small, tidy Hanoi apartment living room: wooden table, a potted green plant, sheer curtain, soft morning window light, warm lamp light. Mr. An: a 68-year-old Vietnamese man, slim, short grey hair, kind tired face, wearing a light-blue short-sleeved button shirt, reading glasses on his head, unwraps the blood-pressure cuff, glances at his phone and smiles softly with relief. Slow push-in, medium close-up. Photorealistic, natural skin texture, calm documentary tone, shallow depth of field, 35 mm lens, 24 fps. No on-screen text, no subtitles, no logos, no signage, no brand names. Any phone or laptop screen faces away from camera or is out of focus. Audio: a teacup placed on wood, gentle room tone. 16:9.</pre></div><div class="pr"><div class="prhead"><span>Prompt b)</span><button onclick="cp(this)">Copy</button></div><pre>Ảnh tĩnh S24 + zoom chậm.</pre></div>
+  </div>
+</section>
+<section class="shot" id="S25">
+  <div class="pics"><a href="keyframes/B1_logo.png" target="_blank"><img src="keyframes/B1_logo.png" alt="keyframes/B1_logo.png" draggable="true"></a><a href="keyframes/B3_logo_app_web.png" target="_blank"><img src="keyframes/B3_logo_app_web.png" alt="keyframes/B3_logo_app_web.png" draggable="true"></a><div class="files">Khung đầu: keyframes/B1_logo.png · Khung cuối: keyframes/B3_logo_app_web.png</div></div>
+  <div class="meta">
+    <div class="top"><b>S25</b><span>2:42–2:48 (6 giây)</span><span class="tag">Veo · khung đầu + khung cuối</span></div>
+    <p class="see">Lặp lại mở đầu: logo VNPreventStroke, rồi app và web xuất hiện.</p>
+    <p class="vo"><span class="lbl">Lời dẫn</span>(không lời, nhạc lên) <span class="src">(—)</span></p>
+    <p class="txt"><span class="lbl">Chữ</span>Chữ có sẵn trong khung B1, B3</p>
+    <p class="how">Flow: bấm tên model → Video → Frames → ảnh khung đầu vào “+ Add start frame”, ảnh khung cuối vào “+ Add end frame” → 16:9, 6 giây → dán prompt → Generate.</p>
+    <div class="pr"><div class="prhead"><span>Prompt</span><button onclick="cp(this)">Copy</button></div><pre>First frame and last frame provided. The headline and subtitle fade out while the logo glides up and shrinks to the top centre; a smartphone rises in on the left and an open laptop slides in on the right, and their labels fade in. Soft light-blue background with a faint network of thin lines and dots that stays perfectly still. Keep the VNPreventStroke heart-and-hand logo, the partner logos, the device screens and every word exactly as in the provided frames; do not redraw, translate, misspell or add any text. No people, no hands. Calm premium brand-film motion, 24 fps. 16:9. Audio: a soft rising whoosh, no voice.  (Nếu logo hoặc chữ bị méo: bỏ clip, dựng trong CapCut bằng 2 ảnh khung đầu/khung cuối, chuyển cảnh Dissolve 0,5 giây.)</pre></div>
+  </div>
+</section>
+<section class="shot" id="S26">
+  <div class="pics"><a href="keyframes/B3_logo_app_web.png" target="_blank"><img src="keyframes/B3_logo_app_web.png" alt="keyframes/B3_logo_app_web.png" draggable="true"></a><a href="keyframes/B5_ket_logo-dong-hanh.png" target="_blank"><img src="keyframes/B5_ket_logo-dong-hanh.png" alt="keyframes/B5_ket_logo-dong-hanh.png" draggable="true"></a><div class="files">Khung đầu: keyframes/B3_logo_app_web.png · Khung cuối: keyframes/B5_ket_logo-dong-hanh.png</div></div>
+  <div class="meta">
+    <div class="top"><b>S26</b><span>2:48–3:00 (12 giây: clip 6 giây + giữ hình 6 giây)</span><span class="tag">Veo · khung đầu + khung cuối</span></div>
+    <p class="see">4 logo đơn vị đồng hành hiện trên thanh trắng phía trên (VinUniversity, Bệnh viện Bạch Mai, AI4LIFE, HCMUS); vòng tròn xanh quanh hai thiết bị; câu chủ đề và dòng cảnh báo nhỏ. Giữ hình 6 giây, nhạc tắt dần.</p>
+    <p class="vo"><span class="lbl">Lời dẫn</span>VNPreventStroke. Hai ứng dụng, một vòng tròn chăm sóc khép kín. <span class="src">(Câu chủ đề nhóm chốt 10/12/2026 (banner: Hai ứng dụng - Một vòng tròn chăm sóc))</span></p>
+    <p class="txt"><span class="lbl">Chữ</span>4 logo đồng hành · VNPreventStroke · 2 ứng dụng - 1 vòng tròn chăm sóc khép kín · dòng nhỏ: Bản demo · Dữ liệu minh họa · Không dùng để chẩn đoán hay điều trị · Cấp cứu: 115 · Một số cảnh quay được tạo bằng AI</p>
+    <p class="how">Flow: bấm tên model → Video → Frames → ảnh khung đầu vào “+ Add start frame”, ảnh khung cuối vào “+ Add end frame” → 16:9, 6 giây → dán prompt → Generate.</p>
+    <div class="pr"><div class="prhead"><span>Prompt</span><button onclick="cp(this)">Copy</button></div><pre>First frame and last frame provided. Four partner logos fade in on a white bar at the top, the VNPreventStroke logo moves slightly down and shrinks, the phone and laptop scale down slightly, the device labels fade out, a thin blue ring draws itself around the devices, then the tagline and the small disclaimer fade in. Soft light-blue background with a faint network of thin lines and dots that stays perfectly still. Keep the VNPreventStroke heart-and-hand logo, the partner logos, the device screens and every word exactly as in the provided frames; do not redraw, translate, misspell or add any text. No people, no hands. Calm premium brand-film motion, 24 fps. 16:9. Audio: one warm synth swell that resolves, no voice.  (Nếu logo hoặc chữ bị méo: bỏ clip, dựng trong CapCut bằng 2 ảnh khung đầu/khung cuối, chuyển cảnh Dissolve 0,5 giây.)</pre></div>
+  </div>
+</section>
+</main>
+<script>
+function cp(b){const t=b.closest('.pr').querySelector('pre').innerText;
+ const done=()=>{b.textContent='Đã copy';b.classList.add('ok');setTimeout(()=>{b.textContent='Copy';b.classList.remove('ok')},1500)};
+ if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done,()=>fb(t,done))}else fb(t,done)}
+function fb(t,done){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();done()}
+</script></body></html>
